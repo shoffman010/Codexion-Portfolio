@@ -1,0 +1,5 @@
+.build/
+/codexion
+docs/subject-audit.md
+.idea/
+*.DS_Store
